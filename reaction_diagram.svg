@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280">
+  <rect width="900" height="280" rx="28" fill="#F7FBFF"/>
+  <text x="450" y="38" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#1F2A44">락타아제에 의한 유당 분해 원리</text>
+  <g transform="translate(60,90)">
+    <rect x="0" y="0" width="190" height="105" rx="20" fill="#E8F1FF" stroke="#7AA7E8" stroke-width="3"/>
+    <circle cx="70" cy="55" r="28" fill="#FFFFFF" stroke="#4E89D8" stroke-width="3"/>
+    <circle cx="120" cy="55" r="28" fill="#FFFFFF" stroke="#4E89D8" stroke-width="3"/>
+    <line x1="98" y1="55" x2="92" y2="55" stroke="#4E89D8" stroke-width="4"/>
+    <text x="95" y="145" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#1F2A44">유당</text>
+    <text x="95" y="172" text-anchor="middle" font-family="Arial" font-size="15" fill="#576176">Lactose</text>
+  </g>
+  <g transform="translate(330,88)">
+    <path d="M65 18 C120 -8 178 20 184 70 C192 133 111 132 89 104 C60 138 -2 116 7 63 C12 31 33 21 65 18Z" fill="#FFF1DA" stroke="#E4A84F" stroke-width="3"/>
+    <circle cx="58" cy="55" r="9" fill="#E4A84F"/>
+    <circle cx="92" cy="76" r="9" fill="#E4A84F"/>
+    <circle cx="126" cy="52" r="9" fill="#E4A84F"/>
+    <text x="95" y="146" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#1F2A44">락타아제</text>
+    <text x="95" y="173" text-anchor="middle" font-family="Arial" font-size="15" fill="#576176">Lactase enzyme</text>
+  </g>
+  <path d="M260 142 H320" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+  <polygon points="320,142 305,132 305,152" fill="#334155"/>
+  <path d="M535 142 H595" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+  <polygon points="595,142 580,132 580,152" fill="#334155"/>
+  <g transform="translate(630,90)">
+    <rect x="0" y="0" width="95" height="105" rx="20" fill="#EFFFF4" stroke="#6ECA87" stroke-width="3"/>
+    <circle cx="47" cy="55" r="30" fill="#FFFFFF" stroke="#4BAF66" stroke-width="3"/>
+    <text x="47" y="145" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#1F2A44">포도당</text>
+    <text x="47" y="172" text-anchor="middle" font-family="Arial" font-size="15" fill="#576176">Glucose</text>
+  </g>
+  <text x="750" y="150" font-family="Arial" font-size="34" font-weight="700" fill="#334155">+</text>
+  <g transform="translate(785,90)">
+    <rect x="0" y="0" width="95" height="105" rx="20" fill="#FFF0F4" stroke="#E4869D" stroke-width="3"/>
+    <circle cx="47" cy="55" r="30" fill="#FFFFFF" stroke="#D85C7B" stroke-width="3"/>
+    <text x="47" y="145" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#1F2A44">갈락토스</text>
+    <text x="47" y="172" text-anchor="middle" font-family="Arial" font-size="15" fill="#576176">Galactose</text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <rect width="900" height="300" rx="28" fill="#F8FAFC"/>
+  <text x="450" y="40" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#1F2A44">온도와 효소 활성의 관계</text>
+  <line x1="100" y1="240" x2="800" y2="240" stroke="#334155" stroke-width="3"/>
+  <line x1="100" y1="240" x2="100" y2="75" stroke="#334155" stroke-width="3"/>
+  <text x="450" y="278" text-anchor="middle" font-family="Arial" font-size="17" fill="#334155">온도(℃)</text>
+  <text x="50" y="160" text-anchor="middle" transform="rotate(-90 50 160)" font-family="Arial" font-size="17" fill="#334155">효소 활성</text>
+  <path d="M110 230 C210 230 255 160 340 118 C420 78 500 75 570 122 C660 182 715 224 790 230" fill="none" stroke="#4E89D8" stroke-width="7" stroke-linecap="round"/>
+  <line x1="450" y1="240" x2="450" y2="78" stroke="#E4A84F" stroke-width="3" stroke-dasharray="8 8"/>
+  <circle cx="450" cy="88" r="10" fill="#E4A84F"/>
+  <text x="450" y="67" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#1F2A44">최적 온도 근처</text>
+  <text x="210" y="220" text-anchor="middle" font-family="Arial" font-size="15" fill="#576176">낮은 온도</text>
+  <text x="690" y="220" text-anchor="middle" font-family="Arial" font-size="15" fill="#576176">높은 온도</text>
+</svg>
